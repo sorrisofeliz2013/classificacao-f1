@@ -13,7 +13,11 @@ header {
 	background-color: #15151e;
 	color: #ffffff;
 	padding: 20px;
-	text-align: center;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 12px;
 }
 
 header h1 {
@@ -24,6 +28,27 @@ header p {
 	margin: 0;
 	color: #d4d4d8;
 	font-size: 14px;
+}
+
+.nav-topo {
+	display: flex;
+	gap: 10px;
+	flex-wrap: wrap;
+	justify-content: center;
+}
+
+.link-topo {
+	color: #ffffff;
+	background-color: #e10600;
+	text-decoration: none;
+	padding: 8px 14px;
+	border-radius: 4px;
+	font-weight: bold;
+	white-space: nowrap;
+}
+
+.link-topo:hover {
+	background-color: #b80500;
 }
 
 main {
@@ -182,6 +207,11 @@ footer {
 }
 
 @media (max-width: 600px) {
+	header {
+		flex-direction: column;
+		text-align: center;
+	}
+
 	.linha-controles {
 		flex-direction: column;
 	}
