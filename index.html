@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Classificação da Fórmula 1</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header>
+		<h1>Classificação da Fórmula 1</h1>
+		<p>Dados em tempo real via API (f1api.dev)</p>
+	</header>
+
+	<main>
+		<section class="controles">
+			<div class="abas" role="group" aria-label="Tipo de classificação">
+				<button type="button" id="aba-pilotos" class="aba ativa" aria-pressed="true">Pilotos</button>
+				<button type="button" id="aba-construtores" class="aba" aria-pressed="false">Construtores</button>
+			</div>
+
+			<label for="temporada">Escolha a temporada</label>
+			<div class="linha-controles">
+				<select id="temporada">
+					<option value="current">Temporada atual</option>
+					<option value="2026">2026</option>
+					<option value="2025">2025</option>
+					<option value="2024">2024</option>
+					<option value="2021">2021</option>
+				</select>
+				<button type="button" id="buscar">Carregar classificação</button>
+			</div>
+		</section>
+
+		<section class="painel">
+			<p id="status" role="status" aria-live="polite"></p>
+			<h2 id="titulo-tabela"></h2>
+
+			<div id="tabela-wrap" class="tabela-wrap" hidden>
+				<table>
+					<thead>
+						<tr id="cabecalho-linha"></tr>
+					</thead>
+					<tbody id="corpo-tabela"></tbody>
+				</table>
+			</div>
+		</section>
+	</main>
+
+	<footer>
+		<p>Projeto de estudo — HTML, CSS, JavaScript e Fetch API</p>
+	</footer>
+
+	<script src="script.js"></script>
+</body>
+</html>
